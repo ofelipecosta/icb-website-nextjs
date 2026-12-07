@@ -32,6 +32,26 @@ export async function getInstalacoes(): Promise<InstalacaoSanity[]> {
   );
 }
 
+export interface GaleriaFoto {
+  _key?: string;
+  asset?: SanityImageSource;
+  alt?: string;
+  legenda?: string;
+}
+
+export interface GaleriaSanity {
+  _id: string;
+  titulo: string;
+  data?: string;
+  fotos?: GaleriaFoto[];
+}
+
+export async function getGalerias(): Promise<GaleriaSanity[]> {
+  return client.fetch(
+    `*[_type == "galeria" && count(fotos) > 0] | order(data desc){ _id, titulo, data, fotos }`
+  );
+}
+
 export interface NoticiaSanity {
   _id: string;
   titulo: string;

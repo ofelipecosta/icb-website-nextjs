@@ -10,6 +10,7 @@ const footerLinks = {
   "O Clube": [
     { label: "Notícias", href: "/noticias" },
     { label: "Nossa História", href: "/historia" },
+    { label: "Galeria de Fotos", href: "/galeria" },
     { label: "Instalações", href: "/#instalacoes" },
     { label: "Administração", href: "/administracao" },
     { label: "Documentos Oficiais", href: "/documentos" },

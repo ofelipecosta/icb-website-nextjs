@@ -42,6 +42,7 @@ const navItems = [
 const dropdowns: Record<string, { label: string; href: string }[]> = {
   "O Clube": [
     { label: "História",               href: "/historia" },
+    { label: "Galeria de Fotos",       href: "/galeria" },
     { label: "Identidade e Filosofia", href: "/identidade" },
     { label: "Administração",          href: "/administracao" },
     { label: "Documentos Oficiais",    href: "/documentos" },
